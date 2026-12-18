@@ -1,0 +1,27 @@
+Author checks (assertions on), Python 3.12.3; direct.py uses python-flint 0.9.0.
+
+python3 -B check.py
+weighted Gaussian 0.2573299203840547 tail bound 8.535209465292366e-05
+cell square sum 0.11212590180835755
+Schur defect 0.138352208
+image, Lipschitz 0.1822164 0.57912
+
+python3 -B scalars.py
+inverse defect 0.0663247141 tail/q 2.631740499886342e-05
+photon upper factor 1.64298576753878
+far comparison and reduced shape OK
+deformed second derivative tail 1.7908860587037083e-05
+closest-orbit gain and net 0.4554 0.10226363636363636
+
+python3 -B angular.py
+17 Bernstein coefficients; minimum 0.007137140790189614
+larger gain rejected
+
+python3 -B independent.py
+240 coefficient tests passed; wrong signs or shifts rejected
+squared dilation derivative norms 1/8 7/64 139/512
+h 10.88 weighted sum through 21 0.2572872443369272
+h 10.5 weighted sum through 21 0.2991813757584352
+
+python3 -B direct.py
+direct angular boxes 20480 smallest lower margin [0.00499936154 +/- 1.07e-12]
