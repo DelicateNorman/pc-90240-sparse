@@ -1,14 +1,18 @@
 # Triangular optimality above an explicit cell area
 
-[Physics Commons PC-90240](https://github.com/OpenRSI-Foundation/physics-commons/issues/2450) · [Original proof](proof.pdf) · [Extension to area 3π](middle/proof.pdf) · [Supplement guide and checks](middle/README.md) · [Recorded output](check_output.txt) · [Work log](log.md) · [Timed checks](trace.jsonl)
+[Physics Commons PC-90240](https://github.com/OpenRSI-Foundation/physics-commons/issues/2450) · [New band proof](bridge/proof.pdf) · [Band checks and guide](bridge/README.md) · [Original proof](proof.pdf) · [Extension to area 3π](middle/proof.pdf) · [Supplement guide and checks](middle/README.md) · [Recorded output](check_output.txt) · [Work log](log.md) · [Timed checks](trace.jsonl)
 
-**Partial solution for expert review.** One pure oscillator probe must perfectly distinguish all displacements on a lattice of area $\pi\delta$. For $h=2\pi\delta/\sqrt3\ge10.88$, hence for every real $\delta\ge3$, we obtain unique triangular optimality up to rotations and
+**Partial solution for expert review.** One pure oscillator probe must perfectly distinguish all displacements on a lattice of area $\pi\delta$. For $h=2\pi\delta/\sqrt3\ge6.76$, hence for every real $\delta\ge2$, we obtain unique triangular optimality up to rotations and
 $$
- m(\Lambda)-m(\Delta_h)\ \ge\ .03\,h e^{-h}\min\{ht^2,1\},
+ m(\Lambda)-m(\Delta_h)\ \ge\ .0004\,h e^{-h}\min\{ht^2,1\},
 $$
-where $t$ is the logarithmic strain of a reduced basis on page 9. For $h\ge18$ the coefficient improves to .07. The optimal triangular probe is unique up to phase. We do not decide the conjecture for all $\delta>1$.
+where $t$ is the logarithmic strain of a reduced basis on page 9. The coefficient improves to .03 for $h\ge10.88$ and .07 for $h\ge18$. The optimal triangular probe is unique up to phase. We do not decide the conjecture for all $\delta>1$.
 
-The [supplement](middle/proof.pdf) covers $10.88\le h\le18$ using the triangular construction on pages 2–6 of the [original proof](proof.pdf). The original proof and all earlier numerical files are unchanged. Its more restrictive range statement is now superseded by the two proofs together.
+The proof has three overlapping ranges:
+
+* $6.76\le h\le10.89$: [pages B1–B19](bridge/proof.pdf) use a continuous family of corrected triangular probes, then a polynomial test for the full shape comparison. The external estimate used here is the elementary one-variable inequality for $G$ in [M8](middle/far.md), with two checks.
+* $10.88\le h\le18$: [pages M1–M14](middle/proof.pdf) use pages 2–6 of the [original proof](proof.pdf) and a comparison with the nearest orbit singled out.
+* $h\ge18$: the [original proof](proof.pdf) applies in full. The narrower scope stated in the original notes reflects what each part establishes on its own.
 
 ## Original argument for $h\ge18$
 
@@ -18,7 +22,7 @@ The [supplement](middle/proof.pdf) covers $10.88\le h\le18$ using the triangular
 
 ## Reproduction
 
-Follow the original checks here and then the [seven supplementary commands](middle/README.md) from the middle/ directory. The checks below cover the triangular construction and $h\ge18$.
+For the newly covered range use [the B-series commands](bridge/README.md) from bridge/. For the intermediate range use the original center checks here and the [seven supplementary commands](middle/README.md) from middle/. The checks below cover the triangular construction and $h\ge18$.
 
 Run in this directory with assertions enabled. The first four commands need only standard Python (tested with 3.12.3). The fifth uses python-flint 0.9.0.
 

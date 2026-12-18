@@ -1,0 +1,55 @@
+Author checks only, assertions on.
+Python 3.12.3, python-flint 0.9.0, NumPy 2.5.5, SciPy 1.18.1.
+
+python3 -B center.py
+data bounds OK, normalization error [1.08492e-13 +/- 9.76e-20]
+Lebesgue [3.50550 +/- 7.33e-8]
+interpolation errors [5.15435e-37 +/- 3.99e-44] [3.19405e-14 +/- 1.74e-20]
+weighted tail [1.82136e-25 +/- 1.22e-31]
+0 nodes [1.623852e-7 +/- 6.12e-15] [2.432275e-7 +/- 3.83e-14]
+1 nodes [2.254693e-7 +/- 5.74e-15] [3.874669e-7 +/- 8.68e-15]
+2 nodes [2.259321e-7 +/- 1.79e-14] [4.120665e-7 +/- 2.86e-14]
+3 nodes [1.946814e-7 +/- 2.00e-14] [3.814828e-7 +/- 2.85e-14]
+4 nodes [1.447226e-7 +/- 4.26e-14] [2.384347e-7 +/- 1.48e-14]
+5 nodes [1.310873e-7 +/- 4.59e-14] [1.044501e-7 +/- 1.18e-15]
+6 nodes [1.382251e-7 +/- 6.28e-15] [4.293065e-8 +/- 4.09e-15]
+7 nodes [1.508954e-7 +/- 2.95e-14] [3.375220e-8 +/- 4.53e-15]
+8 nodes [1.550487e-7 +/- 1.60e-14] [2.487118e-8 +/- 1.31e-15]
+9 nodes [1.537761e-7 +/- 2.41e-14] [1.155267e-8 +/- 4.65e-16]
+10 nodes [1.366254e-7 +/- 1.02e-14] [3.358778e-9 +/- 8.08e-17]
+11 nodes [1.348809e-7 +/- 2.58e-15] [8.215986e-10 +/- 3.20e-17]
+12 nodes [2.011893e-7 +/- 1.17e-14] [4.114408e-10 +/- 1.16e-17]
+13 nodes [3.331459e-7 +/- 4.75e-14] [2.196728e-10 +/- 3.22e-17]
+
+python3 -B margins.py
+inverse bound 19, data [2.4085000e-6 +/- 5.01e-16] Lipschitz [0.032300000 +/- 3e-14]
+outer gap [0.00054431607 +/- 3.77e-12]
+energy and dual norm errors [0.000375518620 +/- 3e-17] [0.00196381605 +/- 2.58e-12]
+
+python3 -B shape.py
+0 energy [0.01184589 +/- 3.73e-9] residual [0.03357350 +/- 4.17e-10] net [0.004710403 +/- 1.85e-10]
+1 energy [0.01225798 +/- 4.21e-9] residual [0.02958301 +/- 4.98e-9] net [0.006541344 +/- 1.56e-12]
+2 energy [0.01141831 +/- 1.76e-10] residual [0.02596210 +/- 2.25e-9] net [0.006844080 +/- 4.40e-10]
+3 energy [0.01022008 +/- 2.43e-9] residual [0.02269254 +/- 1.19e-9] net [0.006558827 +/- 3.99e-10]
+4 energy [0.008900946 +/- 2.16e-10] residual [0.01976728 +/- 4.93e-10] net [0.005961149 +/- 1.22e-10]
+5 energy [0.007584054 +/- 3.89e-10] residual [0.01717849 +/- 4.12e-9] net [0.005207602 +/- 4.81e-10]
+6 energy [0.006344554 +/- 1.68e-10] residual [0.01491185 +/- 3.79e-9] net [0.004403419 +/- 4.13e-10]
+7 energy [0.005223428 +/- 4.57e-10] residual [0.01294816 +/- 3.77e-9] net [0.003615708 +/- 1.12e-10]
+8 energy [0.004238420 +/- 1.13e-10] residual [0.01126408 +/- 3.96e-9] net [0.002884308 +/- 4.48e-10]
+9 energy [0.003392271 +/- 4.68e-10] residual [0.009835422 +/- 4.56e-10] net [0.002229895 +/- 1.09e-10]
+10 energy [0.002678667 +/- 4.13e-10] residual [0.008630792 +/- 2.53e-10] net [0.001661267 +/- 9.29e-11]
+11 energy [0.002086352 +/- 2.37e-10] residual [0.007612337 +/- 2.64e-10] net [0.001179605 +/- 1.20e-10]
+12 energy [0.001601769 +/- 4.56e-10] residual [0.006743750 +/- 2.78e-10] net [0.0007807651 +/- 2.45e-11]
+13 energy [0.001210755 +/- 2.78e-10] residual [0.005989971 +/- 3.92e-10] net [0.0004577256 +/- 3.91e-11]
+
+python3 -B cross.py
+42 center comparisons; sample maxima [3.33226572e-07 4.10607354e-07]
+missing quadratic source rejected, discrepancy 0.001177139229069259
+strip 0 four response tests OK
+strip 2 four response tests OK
+strip 6 four response tests OK
+strip 10 four response tests OK
+strip 13 four response tests OK
+
+python3 -B controls.py
+8 data changes and the degree-zero response rejected

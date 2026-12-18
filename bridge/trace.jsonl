@@ -1,0 +1,13 @@
+{"minute_utc":"2026-12-18T05:01Z","check":"finite center calculation, h=7.25","excerpt":"H energy 1.0137052772696662, nearest multiplier .173401"}
+{"minute_utc":"2026-12-18T05:02Z","check":"initial series majorant, h=10.88, degree six (discarded)","excerpt":"remain -0.0035912"}
+{"minute_utc":"2026-12-18T05:03Z","check":"compare 24-level calculations, squared index cap 16","excerpt":"h=7.25 res 2.2e-07 1.8e-07"}
+{"minute_utc":"2026-12-18T05:05Z","check":"first-strip trial at midpoint","excerpt":"norm 1.1901320088797e-7, D error 8.95376946524e-8"}
+{"minute_utc":"2026-12-18T05:07Z","check":"Chebyshev interpolation test","excerpt":"Lebesgue [3.50550 +/- 7.33e-8]"}
+{"minute_utc":"2026-12-18T05:08Z","check":"continuous tail and interpolation","excerpt":"weighted tail [1.82136e-25 +/- 1.22e-31]"}
+{"minute_utc":"2026-12-18T05:10Z","check":"absolute area majorant on strip 13 (discarded)","excerpt":"-0.000730247798"}
+{"minute_utc":"2026-12-18T05:11Z","check":"two-variable Bernstein test before correction of source (superseded)","excerpt":"strip 13 net 0.0004152242"}
+{"minute_utc":"2026-12-18T05:14Z","check":"direct generalized Laguerre comparison","excerpt":"42 center comparisons; sample maxima [3.33226572e-07 4.10607354e-07]"}
+{"minute_utc":"2026-12-18T05:20Z","check":"check quadratic expansion","excerpt":"T_d w=2d Bw+2d^2 E_*w; include both terms"}
+{"minute_utc":"2026-12-18T05:21Z","check":"independent expansion, dropping the second term (negative control)","excerpt":"missing quadratic source rejected, discrepancy 0.001177139229069259"}
+{"minute_utc":"2026-12-18T05:21Z","check":"corrected certificate, strip 13","excerpt":"net [0.0004577256 +/- 3.91e-11]"}
+{"minute_utc":"2026-12-18T05:22Z","check":"negative tests","excerpt":"8 data changes and the degree-zero response rejected"}
