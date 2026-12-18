@@ -1,20 +1,24 @@
 # Triangular optimality above an explicit cell area
 
-[Physics Commons PC-90240](https://github.com/OpenRSI-Foundation/physics-commons/issues/2450) · [Thirteen-page proof](proof.pdf) · [Recorded output](check_output.txt) · [Work log](log.md) · [Timed checks](trace.jsonl)
+[Physics Commons PC-90240](https://github.com/OpenRSI-Foundation/physics-commons/issues/2450) · [Original proof](proof.pdf) · [Extension to area 3π](middle/proof.pdf) · [Supplement guide and checks](middle/README.md) · [Recorded output](check_output.txt) · [Work log](log.md) · [Timed checks](trace.jsonl)
 
-**Partial solution for expert review.** One pure oscillator probe must perfectly distinguish all displacements on a lattice of area $\pi\delta$. For $h=2\pi\delta/\sqrt3\ge18$, hence for every real $\delta\ge5$, we obtain unique triangular optimality up to rotations and
+**Partial solution for expert review.** One pure oscillator probe must perfectly distinguish all displacements on a lattice of area $\pi\delta$. For $h=2\pi\delta/\sqrt3\ge10.88$, hence for every real $\delta\ge3$, we obtain unique triangular optimality up to rotations and
 $$
- m(\Lambda)-m(\Delta_h)\ \ge\ .07\,h e^{-h}\min\{ht^2,1\},
+ m(\Lambda)-m(\Delta_h)\ \ge\ .03\,h e^{-h}\min\{ht^2,1\},
 $$
-where $t$ is the logarithmic strain of a reduced basis on page 9. The optimum on the triangular lattice is unique up to phase already for $h\ge10.88$; this does not assert shape optimality down to that smaller parameter. We do not decide the conjecture for all $\delta>1$.
+where $t$ is the logarithmic strain of a reduced basis on page 9. For $h\ge18$ the coefficient improves to .07. The optimal triangular probe is unique up to phase. We do not decide the conjecture for all $\delta>1$.
 
-## Argument
+The [supplement](middle/proof.pdf) covers $10.88\le h\le18$ using the triangular construction on pages 2–6 of the [original proof](proof.pdf). The original proof and all earlier numerical files are unchanged. Its more restrictive range statement is now superseded by the two proofs together.
+
+## Original argument for $h\ge18$
 
 1. [Statement](result.md), [synthesis](bounds.md), [correlations](quadratic.md), [inverse](inverse.md), [fixed point](fixed.md), [full supporting form](support.md). A cancellation in the vacuum to first-excitation matrix controls a weighted inverse. There is no finite-dimensional cutoff in the construction.
 2. [Multiplier size](size.md), [cost and short vectors](price.md), [reduced coordinates](geometry.md), [nearest orbit](angular.md). A single short translation excludes large deformations. For the others a lower bound on six Gaussian terms retains the quadratic gain even for arbitrarily small strain.
 3. [Dilation estimates](motion.md), [comparison vector](compare.md), [shape gap](gap.md). Move the vacuum part in the supporting form while keeping the correction and multipliers fixed. The comparison vector need not be feasible. Positivity is tested against all complex probes.
 
 ## Reproduction
+
+Follow the original checks here and then the [seven supplementary commands](middle/README.md) from the middle/ directory. The checks below cover the triangular construction and $h\ge18$.
 
 Run in this directory with assertions enabled. The first four commands need only standard Python (tested with 3.12.3). The fifth uses python-flint 0.9.0.
 

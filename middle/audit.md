@@ -1,0 +1,8 @@
+# Independent calculations
+
+The proof uses [orbit.py](orbit.py), [bootstrap.py](bootstrap.py), [far.py](far.py), [near.py](near.py), and [motion.py](motion.py). Use the [guide](README.md) for commands. Additional checks:
+
+* [independent.py](independent.py) forms all six complex directions without a number-sector filter, applies $W_z|2\rangle$ via two creation operations, and compares 27 responses and 18 off-orbit entries with the series. This is a sample check, not the uniform enclosure.
+* [rational.py](rational.py) uses six broader strips for the nonlinear estimates, rounding upper bounds up to multiples of $10^{-8}$. It checks M8 again with rectangles in $(p,a)$, upper bounding $\cosh t$ to reject small strains. The functions $r e^{10.88(1-r)}$ decrease on the tested range. Use degree 11 Taylor lower bounds for the exponentials.
+* For $G$ first check $[0,3]$ on width $.01$ cells. The series gives $xG'+(x-.3)G=e^{-x}(\cosh x-1)<1/2$. This preserves $G<.2$ for $x\ge3$. From $x=8.88$ use the upper comparison $F=(1-.411 x/(x-1))/(x-1)$. The initial inequality follows by series, and $10^4(x-1)^3(xF'+(x-.3)F-1/2)$ is $890x^3-8547x^2+13877x+2000$, positive by expansion about $8.88$.
+* For M10 use the page 10 interpolation giving a lower mean $(2e^{s/2}+e^{-s})/3$. Compare with $(1+.11s^2)e^y$, $y=s^2/10.88$ through $.94$ and $.085s$ thereafter. As on page 10 take degree 11 lower bounds and sum the upper exponential through degree 7 plus its geometric tail. Test the two polynomials by Bernstein coefficients, canceling $s^2$ in the first only. An increased gain $.13$ fails this check.

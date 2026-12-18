@@ -1,0 +1,11 @@
+{"minute_utc":"2026-12-18T04:44Z","check":"exploratory response using both sectors for the level-two term (discarded)","excerpt":"0.22496867598221187"}
+{"minute_utc":"2026-12-18T04:45Z","check":"first column at h=10.88; exploratory tail norm","excerpt":"0.01574215730714287"}
+{"minute_utc":"2026-12-18T04:46Z","check":"two-direction diagnostic at t=.17, h=10.88","excerpt":"p=0.9290748252773791, normalized length sum 4.019860023597667"}
+{"minute_utc":"2026-12-18T04:47Z","check":"corrected response selection","excerpt":"0.18161317952649694"}
+{"minute_utc":"2026-12-18T04:48Z","check":"orbit.py, intervals","excerpt":"3560 h intervals passed"}
+{"minute_utc":"2026-12-18T04:48Z","check":"far.py, cosine bound","excerpt":"strain-angle boxes 253"}
+{"minute_utc":"2026-12-18T04:49Z","check":"bootstrap.py","excerpt":"cost [1.48802266 +/- 4.45e-9]"}
+{"minute_utc":"2026-12-18T04:50Z","check":"near.py","excerpt":"direct angular boxes 65536 smallest lower margin [0.00743758425 +/- 4.07e-12]"}
+{"minute_utc":"2026-12-18T04:51Z","check":"independent.py, direct response at angle pi/7","excerpt":"0.1816131795264969498540922699913196185927"}
+{"minute_utc":"2026-12-18T04:52Z","check":"rational.py","excerpt":"reduced-basis rectangles 292"}
+{"minute_utc":"2026-12-18T04:56Z","check":"motion.py","excerpt":"residual [0.324463378 +/- 3.46e-10] net [0.0789473684 +/- 2.11e-11]"}
